@@ -38,6 +38,7 @@ python -m pytest -q --cov=app --cov-report=term-missing --cov-report=html:htmlco
 ## V2 traceability
 
 - Requirement register: `client_requirements/README.md`
+- Validation: `python scripts/validate_traceability.py`
 - CSV matrix: `client_requirements/traceability.csv`
 - JSON matrix: `client_requirements/traceability.json`
 - Test plan: `test-plans/V2-test-plan.md`

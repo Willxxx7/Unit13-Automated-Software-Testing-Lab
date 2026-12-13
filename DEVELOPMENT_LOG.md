@@ -33,6 +33,16 @@
 - Added defect and change-request GitHub issue templates.
 - Marked REQ-009 as NOT EXECUTED because no automated or completed manual evidence exists.
 
+### Executed V2 evidence
+
+- Command: `python scripts\validate_traceability.py`
+- Result: Traceability validation passed; 10 requirements and 9 automated test IDs found.
+- Command: `python -m pytest -q --cov=app --cov-report=term-missing --cov-report=html:htmlcov`
+- Result: 16 passed, 0 failed, 0 skipped.
+- Application coverage: 89% (184 statements; 163 executed; 21 missed).
+- JUnit evidence: `test-results/junit.xml`.
+- HTML coverage: `htmlcov/index.html`.
+
 ### Unresolved / later stages
 
 - C# MSTest, Playwright, API, performance and security frameworks are not yet implemented.
