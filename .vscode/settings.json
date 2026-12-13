@@ -1,0 +1,12 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^Set-Location 'C:\\\\Users\\\\c_hallw\\\\Development\\\\Unit13-Automated-Software-Testing-Lab'; Write-Output \"ROOT=\\$PWD\"; git remote -v; git status --short --branch; python --version; node --version; npm --version; git --version; dotnet --version$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^Set-Location 'C:\\\\Users\\\\c_hallw\\\\Development\\\\Unit13-Automated-Software-Testing-Lab'; python -m pip show fastapi uvicorn sqlalchemy pytest pytest-cov httpx 2>\\$null$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}

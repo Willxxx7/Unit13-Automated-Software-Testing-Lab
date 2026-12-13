@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Retail Laboratory</title>
+  <style>
+    body { margin: 0; background: #f3f1ea; color: #1d261f; font-family: Georgia, serif; }
+    header { background: #153d2e; color: white; padding: 1.25rem 5vw; }
+    main { max-width: 1100px; margin: 2rem auto; padding: 0 1rem; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+    article { background: white; border: 1px solid #ccd3cb; border-radius: 8px; padding: 1rem; }
+    .price { font-size: 1.25rem; color: #9c3d21; }
+  </style>
+</head>
+<body>
+  <header><h1>Campus Retail Laboratory</h1></header>
+  <main>
+    <h2>Product catalogue</h2>
+    <div class="products">
+      {% for product in products %}
+      <article>
+        <h3>{{ product.name }}</h3>
+        <p class="price">£{{ '{:.2f}'.format(product.price_pence / 100) }}</p>
+        <p>Stock: {{ product.stock }}</p>
+      </article>
+      {% endfor %}
+    </div>
+  </main>
+</body>
+</html>
