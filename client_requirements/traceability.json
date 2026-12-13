@@ -1,0 +1,17 @@
+{
+  "evidence_source": "test-results/junit.xml",
+  "software_version": "V2",
+  "generated_status": "derived from pytest execution; planned fields are not inferred",
+  "requirements": [
+    {"requirement_id":"REQ-001","test_ids":["TC-PY-004","TC-PY-005","TC-PY-006"],"status":"covered"},
+    {"requirement_id":"REQ-002","test_ids":["TC-PY-004","TC-PY-007"],"status":"covered"},
+    {"requirement_id":"REQ-003","test_ids":["TC-PY-003"],"status":"covered"},
+    {"requirement_id":"REQ-004","test_ids":["TC-PY-008","TC-PY-009"],"status":"covered"},
+    {"requirement_id":"REQ-005","test_ids":["TC-PY-001"],"status":"covered"},
+    {"requirement_id":"REQ-006","test_ids":["TC-PY-001"],"status":"covered"},
+    {"requirement_id":"REQ-007","test_ids":["TC-PY-008"],"status":"covered"},
+    {"requirement_id":"REQ-008","test_ids":["TC-PY-008"],"status":"covered"},
+    {"requirement_id":"REQ-009","test_ids":[],"status":"not_implemented"},
+    {"requirement_id":"REQ-010","test_ids":["TC-PY-002","TC-PY-005","TC-PY-007","TC-PY-009"],"status":"covered"}
+  ]
+}

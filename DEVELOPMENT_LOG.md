@@ -24,6 +24,15 @@
 - JUnit evidence: `test-results/junit.xml`.
 - HTML coverage: `htmlcov/index.html`.
 
+### V2 - Requirements and traceability
+
+- Added stable `TC-PY-001` to `TC-PY-009` pytest identifiers and requirement markers.
+- Added CSV and JSON requirement traceability matrices.
+- Added the V2 test plan and regression baseline.
+- Added Agile, Scrum, Kanban and Waterfall testing guidance.
+- Added defect and change-request GitHub issue templates.
+- Marked REQ-009 as NOT EXECUTED because no automated or completed manual evidence exists.
+
 ### Unresolved / later stages
 
 - C# MSTest, Playwright, API, performance and security frameworks are not yet implemented.

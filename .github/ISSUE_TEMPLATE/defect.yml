@@ -1,0 +1,56 @@
+name: Defect
+description: Record a defect with reproducible evidence
+labels: [defect]
+title: "DEF-XXX: "
+body:
+  - type: input
+    id: defect_id
+    attributes:
+      label: Defect ID
+      placeholder: DEF-001
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behaviour
+    validations:
+      required: true
+  - type: dropdown
+    id: severity
+    attributes:
+      label: Severity
+      options:
+        - Minor
+        - Major
+        - Critical
+    validations:
+      required: true
+  - type: input
+    id: requirement
+    attributes:
+      label: Linked requirement
+      placeholder: REQ-001
+  - type: input
+    id: test
+    attributes:
+      label: Linked test case
+      placeholder: TC-PY-001

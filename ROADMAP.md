@@ -1,13 +1,13 @@
 # Implementation Roadmap
 
-## Current stage: V1
+## Current stage: V2
 
 The laboratory is developed in stages. This roadmap distinguishes implementation targets from executed evidence.
 
 | Stage | Scope | Exit evidence |
 |---|---|---|
-| V1 | Working Flask/SQLite retail application and basic pytest framework | Executed unit tests; JUnit XML pending V2 reporting integration |
-| V2 | Requirements and traceability | Requirement register linked to test IDs |
+| V1 | Working Flask/SQLite retail application and basic pytest framework | Executed unit tests and JUnit XML evidence |
+| V2 | Requirements and traceability | Requirement register linked to stable pytest test IDs and traceability matrices |
 | V3 | REST and SOAP testing | Endpoint contracts and API test evidence |
 | V4 | Performance, stress and security testing | Local-only k6/Locust and ZAP evidence |
 | V5 | Reporting engine | Normalised JSON plus CSV, Excel and HTML evidence |

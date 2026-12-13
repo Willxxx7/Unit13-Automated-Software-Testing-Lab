@@ -1,0 +1,18 @@
+Requirement ID,Test ID,Test Title,Framework,Methodology,Execution Status,Actual Result,Evidence
+REQ-001,TC-PY-004,test_registration_login_and_logout,pytest,Unit and functional testing,PASS,Executed successfully; 201 registration and 200 login/logout behaviour observed,test-results/junit.xml
+REQ-001,TC-PY-005,test_registration_validation,pytest,Unit and validation testing,PASS,Executed validation cases observed,test-results/junit.xml
+REQ-001,TC-PY-006,test_duplicate_registration,pytest,Unit and negative testing,PASS,Duplicate email returned 409 in test,test-results/junit.xml
+REQ-002,TC-PY-004,test_registration_login_and_logout,pytest,Unit and functional testing,PASS,Valid login observed,test-results/junit.xml
+REQ-002,TC-PY-007,test_invalid_login,pytest,Security and negative testing,PASS,Invalid login returned 401 in test,test-results/junit.xml
+REQ-003,TC-PY-003,test_product_catalogue,pytest,Functional testing,PASS,HTTP 200 and five synthetic products observed,test-results/junit.xml
+REQ-004,TC-PY-008,test_basket_stock_validation_and_checkout,pytest,Functional and boundary testing,PASS,Excess stock quantity returned 400 in test,test-results/junit.xml
+REQ-004,TC-PY-009,test_negative_basket_quantity,pytest,Negative testing,PASS,Negative quantity returned 400 in test,test-results/junit.xml
+REQ-005,TC-PY-001,test_discount_boundaries,pytest,Unit and boundary testing,PASS,Executed 10% boundary cases,test-results/junit.xml
+REQ-006,TC-PY-001,test_discount_boundaries,pytest,Unit and boundary testing,PASS,Executed 20% boundary cases,test-results/junit.xml
+REQ-007,TC-PY-008,test_basket_stock_validation_and_checkout,pytest,Security and functional testing,PASS,Unauthorised checkout returned 401 in test,test-results/junit.xml
+REQ-008,TC-PY-008,test_basket_stock_validation_and_checkout,pytest,Functional testing,PASS,Confirmed checkout and order creation observed,test-results/junit.xml
+REQ-009,,No automated test recorded for empty-basket checkout,pytest,Negative testing,NOT EXECUTED,No actual result available; field requires test implementation,test-results/junit.xml
+REQ-010,TC-PY-002,test_negative_discount_subtotal_raises_exception,pytest,Exception testing,PASS,ValueError raised for negative subtotal,test-results/junit.xml
+REQ-010,TC-PY-005,test_registration_validation,pytest,Validation and negative testing,PASS,Structured HTTP 400 validation responses observed,test-results/junit.xml
+REQ-010,TC-PY-007,test_invalid_login,pytest,Security and negative testing,PASS,Structured HTTP 401 response observed,test-results/junit.xml
+REQ-010,TC-PY-009,test_negative_basket_quantity,pytest,Negative testing,PASS,Structured HTTP 400 response observed,test-results/junit.xml

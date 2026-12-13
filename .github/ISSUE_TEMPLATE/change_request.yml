@@ -1,0 +1,33 @@
+name: Change request
+description: Request a change to requirements or implemented behaviour
+labels: [change-request]
+title: "CR-XXX: "
+body:
+  - type: input
+    id: change_id
+    attributes:
+      label: Change request ID
+      placeholder: CR-001
+    validations:
+      required: true
+  - type: textarea
+    id: request
+    attributes:
+      label: Proposed change
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Business or educational reason
+    validations:
+      required: true
+  - type: input
+    id: requirement
+    attributes:
+      label: Affected requirement
+      placeholder: REQ-001
+  - type: textarea
+    id: regression
+    attributes:
+      label: Required regression testing

@@ -35,6 +35,15 @@ python -m pytest -q --cov=app --cov-report=term-missing --cov-report=html:htmlco
 - See `ROADMAP.md` for stages and `DEVELOPMENT_LOG.md` for actual results.
 - Requirements begin in `client_requirements/README.md`.
 
+## V2 traceability
+
+- Requirement register: `client_requirements/README.md`
+- CSV matrix: `client_requirements/traceability.csv`
+- JSON matrix: `client_requirements/traceability.json`
+- Test plan: `test-plans/V2-test-plan.md`
+- Regression baseline: `regression-testing/README.md`
+- Development methodology comparison: `development-methodologies/README.md`
+
 ## Repository status
 
-V1 provides the stable application and pytest slice. Later stages add frameworks, reporting, defect management and the Mission Control dashboard incrementally.
+V1 provides the stable application and pytest slice. V2 adds requirement traceability and test planning. Later stages add frameworks, reporting, defect management and the Mission Control dashboard incrementally.

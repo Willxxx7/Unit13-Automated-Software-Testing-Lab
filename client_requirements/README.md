@@ -14,3 +14,11 @@ All requirements are synthetic and uniquely identifiable.
 | REQ-008 | The system shall reduce stock after confirmed checkout. | Confirmed order reduces product stock by purchased quantity. | Must |
 | REQ-009 | The system shall reject an empty basket checkout. | Empty checkout returns HTTP 400. | Should |
 | REQ-010 | The system shall return structured errors for invalid requests. | JSON error responses use a clear `error` field and appropriate HTTP status. | Must |
+
+## V2 traceability
+
+- CSV matrix: [traceability.csv](traceability.csv)
+- Machine-readable matrix: [traceability.json](traceability.json)
+- Test plan: [../test-plans/V2-test-plan.md](../test-plans/V2-test-plan.md)
+
+REQ-009 is not implemented in the executed automated baseline. A manual acceptance test is planned in the V2 test plan, and the requirement remains NOT EXECUTED until evidence exists.
