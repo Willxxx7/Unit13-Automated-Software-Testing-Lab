@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: unit13-mission-control
+    runtime: static
+    buildCommand: echo "Static dashboard"
+    staticPublishPath: ./dashboard
