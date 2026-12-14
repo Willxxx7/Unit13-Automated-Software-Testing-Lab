@@ -1,0 +1,35 @@
+name: Unit 13 controlled performance and security
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements.txt locust bandit pip-audit
+      - name: Static security scan
+        run: bandit -r app -f json -o bandit.json
+        continue-on-error: true
+      - name: Dependency scan
+        run: pip-audit -r requirements.txt -f json -o dependency-audit.json
+        continue-on-error: true
+      - name: Controlled local load
+        run: |
+          python -m flask --app app.main run > server.log 2>&1 &
+          for i in $(seq 1 30); do curl -fs http://127.0.0.1:5000/api/products && break; sleep 1; done
+          locust -f performance-tests/locustfile.py --headless -u 10 -r 2 -t 30s --host http://127.0.0.1:5000 --csv load
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: performance-security-evidence
+          path: |
+            bandit.json
+            dependency-audit.json
+            load*.csv
+            server.log
