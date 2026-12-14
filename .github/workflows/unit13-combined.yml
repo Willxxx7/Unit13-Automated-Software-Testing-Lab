@@ -30,6 +30,9 @@ jobs:
         if: always()
       - run: python scripts/merge_evidence.py test-results combined-evidence
         if: always()
+      - name: Generate master workbook
+        if: always() && hashFiles('combined-evidence/combined.json') != ''
+        run: python scripts/master_evidence.py combined-evidence/combined.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
